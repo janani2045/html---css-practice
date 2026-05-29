@@ -1,0 +1,64 @@
+<!-- 15. Build a sidebar layout with a fixed sidebar and scrollable main content -->
+<!-- Question: Build a sidebar layout with a fixed sidebar and scrollable main content -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fixed Sidebar Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .sidebar {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 220px;
+            height: 100%;
+            background-color: #333;
+            color: white;
+            padding: 20px;
+        }
+
+        .sidebar h2 {
+            margin-top: 0;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin: 15px 0;
+        }
+
+        .main-content {
+            margin-left: 240px;
+            padding: 20px;
+            height: 100vh;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Menu</h2>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="main-content">
+        <h1>Main Content</h1>
+        <p>This content can be scrolled while the sidebar remains fixed.</p>
+
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        
+    </div>
+
+</body>
+</html>

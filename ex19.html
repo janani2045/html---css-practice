@@ -1,0 +1,109 @@
+<!-- 19. Build a fully responsive header with a hamburger menu icon (no JS) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Header</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    header{
+      background:#2c3e50;
+      padding:15px 30px;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      color:white;
+      font-size:24px;
+      font-weight:bold;
+    }
+
+    .menu{
+      display:flex;
+      gap:20px;
+    }
+
+    .menu a{
+      color:white;
+      text-decoration:none;
+      font-size:18px;
+    }
+
+    #check{
+      display:none;
+    }
+
+    .hamburger{
+      display:none;
+      font-size:28px;
+      color:white;
+      cursor:pointer;
+    }
+
+    @media(max-width:768px){
+
+      .hamburger{
+        display:block;
+      }
+
+      .menu{
+        position:absolute;
+        top:70px;
+        left:-100%;
+        width:100%;
+        background:#34495e;
+        flex-direction:column;
+        text-align:center;
+        transition:0.3s;
+        padding:20px 0;
+      }
+
+      .menu a{
+        padding:10px;
+        display:block;
+      }
+
+      #check:checked ~ .menu{
+        left:0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+
+    <div class="logo">MySite</div>
+
+    <input type="checkbox" id="check">
+
+    <label for="check" class="hamburger">
+      ☰
+    </label>
+
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </div>
+
+  </nav>
+</header>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!-- Question: Create a pricing table with 3 plans — highlight a recommended one -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pricing Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin: 20px;
+        }
+
+        .pricing-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .plan {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .recommended {
+            border: 3px solid green;
+            transform: scale(1.05);
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 30px;
+            color: green;
+            margin: 15px 0;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        .tag {
+            background-color: green;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Pricing Plans</h1>
+
+    <div class="pricing-container">
+
+        <div class="plan">
+            <h2>Basic</h2>
+            <div class="price">₹499</div>
+            <ul>
+                <li>5 Projects</li>
+                <li>10 GB Storage</li>
+                <li>Email Support</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+        <div class="plan recommended">
+            <div class="tag">Recommended</div>
+            <h2>Pro</h2>
+            <div class="price">₹999</div>
+            <ul>
+                <li>20 Projects</li>
+                <li>50 GB Storage</li>
+                <li>Priority Support</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+        <div class="plan">
+            <h2>Premium</h2>
+            <div class="price">₹1499</div>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>100 GB Storage</li>
+                <li>24/7 Support</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
